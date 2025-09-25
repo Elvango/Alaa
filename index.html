@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alaa Elzarzour | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #374151;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #1f2937;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 50%;
+            height: 4px;
+            background-color: #ef4444;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-red-500">Alaa Elzarzour</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-600 hover:text-red-500 transition-colors duration-300">About</a>
+                <a href="#skills" class="text-gray-600 hover:text-red-500 transition-colors duration-300">Skills</a>
+                <a href="#projects" class="text-gray-600 hover:text-red-500 transition-colors duration-300">Projects</a>
+                <a href="#contact" class="text-gray-600 hover:text-red-500 transition-colors duration-300">Contact</a>
+            </div>
+            <button id="menu-button" class="md:hidden text-gray-600 hover:text-red-500 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#about" class="block py-2 px-4 text-gray-800 hover:bg-gray-100 transition-colors duration-200">About</a>
+            <a href="#skills" class="block py-2 px-4 text-gray-800 hover:bg-gray-100 transition-colors duration-200">Skills</a>
+            <a href="#projects" class="block py-2 px-4 text-gray-800 hover:bg-gray-100 transition-colors duration-200">Projects</a>
+            <a href="#contact" class="block py-2 px-4 text-gray-800 hover:bg-gray-100 transition-colors duration-200">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero" class="bg-gradient-to-r from-gray-900 to-gray-700 text-white py-20 md:py-32 flex items-center justify-center text-center">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col items-center">
+                    <div class="w-32 h-32 md:w-40 md:h-40 bg-gray-600 rounded-full overflow-hidden mb-4 border-4 border-gray-500">
+                        <img src="https://placehold.co/200x200/525252/FFF?text=Alaa" alt="Alaa Elzarzour" class="w-full h-full object-cover">
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-2">
+                        Alaa-Eldin Ahmed Elzarzour
+                    </h1>
+                    <p class="text-xl md:text-2xl font-light text-gray-300 mb-6">
+                        Cyber Security & Web Development Enthusiast
+                    </p>
+                    <a href="#contact" class="bg-red-500 hover:bg-red-600 transition-colors duration-300 text-white font-bold py-3 px-8 rounded-full shadow-lg">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col items-center">
+                    <h2 class="section-title mb-10">About Me</h2>
+                    <p class="text-lg text-gray-600 max-w-3xl text-center leading-relaxed">
+                        I am a B.Sc. student in Cyber Security with a strong passion for both defensive and offensive security, as well as web development. I have hands-on experience in configuring firewalls, performing threat detection, and conducting penetration testing. My skills span across various technologies including PHP, SQL, HTML, CSS, and Python. I am a dedicated and adaptable individual with a keen eye for detail, always eager to learn and take on new challenges.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col items-center">
+                    <h2 class="section-title mb-10">Skills</h2>
+                    <div class="w-full max-w-5xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Skill Card 1 -->
+                        <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-red-500">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-3">Cyber Security</h3>
+                            <ul class="text-gray-600 list-disc list-inside space-y-2">
+                                <li>FortiGate Firewall Configuration</li>
+                                <li>Threat Detection & Network Access Management</li>
+                                <li>Penetration Testing (Manual & Tool-based)</li>
+                                <li>OWASP Top 10 Vulnerabilities (XSS, SQLi, Auth Flaws)</li>
+                            </ul>
+                        </div>
+                        <!-- Skill Card 2 -->
+                        <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-red-500">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-3">Development</h3>
+                            <ul class="text-gray-600 list-disc list-inside space-y-2">
+                                <li>Web Development: HTML, CSS, JavaScript, PHP</li>
+                                <li>Database: SQL (Designing, Optimizing, Managing)</li>
+                                <li>Java GUI & Python Desktop Applications</li>
+                                <li>Backend & Frontend Integration</li>
+                            </ul>
+                        </div>
+                        <!-- Skill Card 3 -->
+                        <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-red-500">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-3">Soft Skills</h3>
+                            <ul class="text-gray-600 list-disc list-inside space-y-2">
+                                <li>Teamwork & Leadership</li>
+                                <li>Communication & Presentation</li>
+                                <li>Adaptability & Time Management</li>
+                                <li>Smart Working & Problem-Solving</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col items-center">
+                    <h2 class="section-title mb-10">Projects</h2>
+                    <div class="w-full max-w-5xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Project Card 1 -->
+                        <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">OWASP Juice Shop (Hack The Site)</h3>
+                            <p class="text-gray-600 mb-4">A web application built to be deliberately insecure, used for security training. This project involved finding and exploiting vulnerabilities.</p>
+                            <a href="#" class="inline-block bg-gray-800 text-white text-sm px-4 py-2 rounded-full hover:bg-gray-700 transition-colors duration-300">View Project</a>
+                        </div>
+                        <!-- Project Card 2 -->
+                        <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Web Online Store</h3>
+                            <p class="text-gray-600 mb-4">Development of a functional e-commerce website, showcasing skills in web development and database management.</p>
+                            <a href="#" class="inline-block bg-gray-800 text-white text-sm px-4 py-2 rounded-full hover:bg-gray-700 transition-colors duration-300">View Project</a>
+                        </div>
+                        <!-- Project Card 3 -->
+                        <div class="bg-gray-100 p-6 rounded-xl shadow-md hover:shadow-xl transition-shadow duration-300">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-2">Library Management System</h3>
+                            <p class="text-gray-600 mb-4">A system to manage library books and user data, developed using Java GUI. This project demonstrates desktop application development skills.</p>
+                            <a href="#" class="inline-block bg-gray-800 text-white text-sm px-4 py-2 rounded-full hover:bg-gray-700 transition-colors duration-300">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 bg-gray-900 text-white">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col items-center">
+                    <h2 class="section-title text-white mb-10">Get In Touch</h2>
+                    <p class="text-center text-gray-300 mb-8 max-w-2xl">
+                        I'm currently seeking new opportunities and challenges. If you'd like to collaborate or just say hello, feel free to reach out to me via email or LinkedIn.
+                    </p>
+                    <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-8">
+                        <a href="mailto:alaaahmed.m660@gmail.com" class="flex items-center space-x-2 text-white hover:text-red-500 transition-colors duration-300">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <span>alaaahmed.m660@gmail.com</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/alaa-ahmed3/" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 text-white hover:text-red-500 transition-colors duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.23 0H1.77C.79 0 0 .79 0 1.77v20.46c0 .98.79 1.77 1.77 1.77h20.46c.98 0 1.77-.79 1.77-1.77V1.77c0-.98-.79-1.77-1.77-1.77zm-14.71 20.46H3.63V9.08h3.89v11.38zM5.57 7.21c-1.35 0-2.45-1.1-2.45-2.45s1.1-2.45 2.45-2.45 2.45 1.1 2.45 2.45-1.1 2.45-2.45 2.45zM20.46 20.46h-3.89v-5.6c0-1.34-1.09-2.43-2.43-2.43s-2.43 1.09-2.43 2.43v5.6h-3.89V9.08h3.89v1.73c.5-.9 1.25-1.76 2.3-2.17 1.05-.41 2.22-.5 3.32-.23 1.1.27 2.12.92 2.87 1.79.75.87 1.2 1.94 1.2 3.12v7.14z"></path></svg>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-6 text-center">
+        <p>&copy; <span id="year"></span> Alaa Elzarzour. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Set the current year in the footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle functionality
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Hide mobile menu when a link is clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
